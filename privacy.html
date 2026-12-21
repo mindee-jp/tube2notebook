@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tube2Notebook Privacy Policy / プライバシーポリシー</title>
+<style>
+:root{--bg:#fff;--fg:#1f2328;--mut:#59636e;--line:#d1d9e0;--acc:#0b57d0;--card:#f6f8fa;--warn:#fff8c5;--warnb:#d4a72c}
+@media (prefers-color-scheme:dark){:root{--bg:#0d1117;--fg:#e6edf3;--mut:#9198a1;--line:#30363d;--acc:#79b8ff;--card:#161b22;--warn:#2d2a12;--warnb:#9e8a2a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI","Hiragino Sans","Noto Sans JP",sans-serif}
+main{max-width:760px;margin:0 auto;padding:20px 16px 56px}
+h1{font-size:1.6rem;margin:.4em 0}h2{font-size:1.2rem;margin:1.8em 0 .4em;padding-bottom:.2em;border-bottom:1px solid var(--line)}h3{font-size:1.02rem;margin:1.2em 0 .2em}
+a{color:var(--acc)}p,ul,ol{margin:.5em 0}li{margin:.2em 0}
+.note{background:var(--warn);border:1px solid var(--warnb);border-radius:8px;padding:10px 14px;font-size:.92rem}
+.lang{display:flex;gap:8px;margin:8px 0}.lang a{border:1px solid var(--line);border-radius:999px;padding:2px 14px;text-decoration:none;background:var(--card)}
+.mut{color:var(--mut);font-size:.9rem}
+details{border:1px solid var(--line);border-radius:8px;padding:8px 14px;margin:8px 0;background:var(--card)}summary{cursor:pointer;font-weight:600}
+table{border-collapse:collapse;width:100%;font-size:.93rem;display:block;overflow-x:auto}th,td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}th{background:var(--card)}
+code{background:var(--card);padding:1px 5px;border-radius:4px;font-size:.9em;word-break:break-all}
+hr{border:0;border-top:1px solid var(--line);margin:40px 0}
+.cards{display:grid;gap:12px;margin:20px 0}.cards a{display:block;border:1px solid var(--line);border-radius:10px;padding:14px 16px;background:var(--card);text-decoration:none}
+</style>
+</head>
+<body>
+<main>
+<section id="ja" lang="ja">
+<h1>Tube2Notebook プライバシーポリシー</h1>
+<div class="lang"><a href="#ja">日本語</a><a href="#en">English</a></div>
+<p class="mut">制定日: 2026年11月20日 / 改定日: 2026年12月18日（決済・ライセンスの管理を Polar から Gumroad に変更）</p>
+<p>Tube2Notebook（以下「本拡張」）は、YouTube のチャンネルやプレイリストの文字起こしを集め、Gemini Notebook（旧 NotebookLM）に取り込むための Chrome 拡張機能です。本拡張は<strong>非公式のツールで、Google LLC とは関係ありません</strong>。Gemini・YouTube・Google ドライブは Google LLC の商標です。このポリシーは、本拡張が扱う情報と、その使いみちを説明します。</p>
+
+<h2>1. 要点</h2>
+<ul>
+<li>本拡張は、開発者のサーバーに、あなたの情報を<strong>送りません</strong>。開発者はあなたのデータを受け取りません。</li>
+<li>文字起こしなどのデータは、あなたの Chrome（端末内）、あなた自身の Google ドライブ、あなたのダウンロードフォルダにだけ保存されます。</li>
+<li>Pro 版のライセンスの確認のため、本拡張は販売者の Gumroad に、ライセンスキーと商品 ID を送ります（第 6 章）。決済情報（カード番号など）は Gumroad が扱い、本拡張と開発者は受け取りません。</li>
+<li>データの販売はしません。広告や解析ツールも入っていません。</li>
+</ul>
+
+<h2>2. 扱う情報と保存先</h2>
+<table>
+<tr><th>情報</th><th>内容</th><th>保存先</th></tr>
+<tr><td>登録したチャンネル・プレイリストの情報</td><td>名前、URL、動画の一覧、取得の進み具合、取得時刻の設定、Gemini Notebook のノートブックの URL・名前</td><td>端末内（Chrome の拡張機能用ストレージ）</td></tr>
+<tr><td>文字起こし</td><td>YouTube から取得した、動画のタイトル・投稿日・文字起こし（字幕が無いときは概要欄のテキスト）</td><td>端末内（拡張機能用ストレージ）。保存先の設定に応じて、あなたの Google ドライブ、またはダウンロードフォルダにも Markdown ファイルとして保存</td></tr>
+<tr><td>設定</td><td>保存先の選択、フォルダ名、自動取得の時刻、言語など</td><td>端末内（拡張機能用ストレージ）</td></tr>
+<tr><td>動作ログ</td><td>取得の経過やエラーの記録（動画のタイトルを含むことがあります）。画面の「コピー」ボタンで、あなた自身がコピーするまで、外へは出ません</td><td>端末内（拡張機能用ストレージ）</td></tr>
+<tr><td>チャンネル一覧と設定のバックアップ</td><td>登録したチャンネルの名前・URL・ノートブックの URL・取得スケジュールと、設定の内容（文字起こしや、ライセンスキーは含みません）</td><td>端末内（拡張機能用ストレージ）。Google ドライブに接続しているときは、あなた自身のドライブの保存フォルダに「Tube2Notebook_settings.json」というファイルとしても保存します（別の端末や、拡張を入れ直したあとに、登録を戻すためです）</td></tr>
+<tr><td>Google ドライブの管理情報</td><td>本拡張が作ったフォルダ・ファイルの ID など</td><td>端末内（拡張機能用ストレージ）</td></tr>
+<tr><td>Pro ライセンスキーと有効化の情報</td><td>Pro 版を有効にしたときの、ライセンスキー、確認した時刻、Pro かどうかの状態</td><td>端末内（拡張機能用ストレージ）。有効化と確認のときに、Gumroad へ送ります（第 6 章）</td></tr>
+<tr><td>Google アカウントのメールアドレス</td><td>どのアカウントに接続しているかを、あなたの画面に表示するためだけに、Google ドライブの API から読み取ります。保存せず、どこにも送りません</td><td>保存しません（画面に表示するだけ）</td></tr>
+</table>
+<p>これらの情報は、本拡張の機能を提供する目的にだけ使います。</p>
+
+<h2>3. Google ログインと権限（Google ドライブ）</h2>
+<p>文字起こしを Google ドライブに保存する機能を使うとき、Google アカウントで接続を求めます。要求する権限は次の 1 つだけです。</p>
+<ul>
+<li><code>https://www.googleapis.com/auth/drive.file</code> — 本拡張が作成したファイル・フォルダだけを、読み書きできる権限です。あなたの Google ドライブにある、ほかのファイルは見えず、触れません。</li>
+</ul>
+<p>本拡張は、ドライブに「Tube2Notebook」というフォルダ（名前は設定で変えられます）を作り、その中に文字起こしの Markdown ファイルと、チャンネル一覧・設定のバックアップ（Tube2Notebook_settings.json）を作成・更新します。ファイルを他人と共有する設定にはしません。Gemini Notebook には、このファイルの URL を、あなた自身のブラウザの操作として取り込ませます。</p>
+<p>ログインのためのアクセストークンは、Chrome が管理します。本拡張は、これを開発者に送りません。</p>
+
+<h2>4. 通信先</h2>
+<p>本拡張が通信するのは、次の相手だけです。開発者のサーバーはありません（開発者自身のサーバーへは、何も送りません）。</p>
+<ul>
+<li><strong>YouTube</strong>（youtube.com）— チャンネルの動画一覧と、文字起こしの取得。あなたの Chrome のログイン状態（Cookie）を使って、あなたがブラウザで見るのと同じ情報を読みます。</li>
+<li><strong>Google ドライブ</strong>（googleapis.com）— 文字起こしのファイルの作成・更新、接続の解除（トークンの取り消し）。</li>
+<li><strong>Gemini Notebook</strong>（notebooklm.google.com、notebook.google.com）— ノートブックの作成と、ソース（ドライブのファイル）の取り込み。あなたがログインしているタブを、拡張が操作します。</li>
+<li><strong>Gumroad</strong>（api.gumroad.com）— Pro ライセンスキーの有効化と確認。送る内容と時期は、第 6 章に記します。</li>
+</ul>
+<p>「ローカル」保存を選んだときは、Chrome の「ダウンロード」機能で、ダウンロードフォルダ内の「Tube2Notebook」フォルダにファイルを保存します。</p>
+
+<h2>5. 第三者への提供</h2>
+<p>あなたの情報を、販売・貸与することはありません。広告・行動分析・信用調査などの目的にも使いません。文字起こしなどのデータは、開発者のもとに届かないため、開発者が読むことはありません。第三者へ送るのは、Pro のライセンス確認のために Gumroad へ送る情報（第 6 章）だけです。</p>
+
+<h2>6. Pro 版の購入とライセンス（Gumroad）</h2>
+<p>無料版では、登録できるチャンネル（またはプレイリスト）が 1 つまでです。Pro 版（買い切り $9.99）は、登録数が無制限になります。購入は、<strong>Gumroad</strong>（gumroad.com）を通します。Gumroad が販売者（Merchant of Record）として、決済と各国の税の処理を行います。</p>
+<ul>
+<li><strong>決済情報</strong>: カード番号などの決済情報は、Gumroad の購入画面でだけ入力します。Gumroad が扱い、本拡張と開発者は受け取りません。Gumroad での個人情報の扱いは、<a href="https://gumroad.com/privacy">Gumroad のプライバシーポリシー</a>に従います。</li>
+<li><strong>ライセンスキー</strong>: 購入すると、購入直後の画面に、キーが表示されます。Gumroad からのレシートのメールにも書かれています。拡張の設定の「Pro ライセンス」欄に入れて、有効にします。キーは端末内（chrome.storage.local）に保存します。</li>
+<li><strong>拡張から Gumroad へ送る情報</strong>: ライセンスキーと商品 ID だけです。送るのは、(1) 有効にするとき、(2) 24 時間に 1 回の確認のときです。目的は、キーが有効か（返金されていないか）の確認だけで、Gumroad の返答は、Pro かどうかの判定にだけ使います。</li>
+<li><strong>開発者のサーバーへは送りません</strong>。拡張は Gumroad の公開用 API（<code>https://api.gumroad.com</code>）へ直接通信します。</li>
+<li><strong>無効になったとき</strong>: 返金や失効でキーが無効になると、次の確認で無料版に戻ります（登録済みのチャンネルは消えませんが、新しく足せなくなります）。30 日間確認できないときも、確認できるまで Pro は止まります。</li>
+</ul>
+<p>Gumroad が、購入者のメールアドレスなどを、どう扱うかは、Gumroad のポリシーに従います。開発者は、Gumroad のダッシュボードで、購入やライセンスキーの記録を見ることがあります。</p>
+
+<h2>7. データの削除方法</h2>
+<ul>
+<li><strong>端末内のデータ</strong>: Chrome の「拡張機能」画面から、Tube2Notebook を削除すると、拡張機能用ストレージのデータがすべて消えます。拡張の画面でチャンネルを削除して、そのチャンネルの記録だけを消すこともできます。</li>
+<li><strong>Google ドライブのファイル</strong>: ドライブの「Tube2Notebook」フォルダ（またはあなたが指定した名前のフォルダ。文字起こしと、バックアップの Tube2Notebook_settings.json が入っています）を、あなた自身で削除してください。拡張を削除しても、ドライブのファイルは自動では消えません。</li>
+<li><strong>ダウンロードフォルダのファイル</strong>: ダウンロードフォルダ内の「Tube2Notebook」フォルダを、削除してください。</li>
+<li><strong>Google アカウントとの接続</strong>: 拡張の画面の「接続を解除」ボタン、または Google アカウントの「セキュリティ」→「サードパーティのアプリとサービス」から、Tube2Notebook のアクセスを削除できます。</li>
+<li><strong>Pro ライセンスキー</strong>: 拡張を削除すると、端末内のキーも消えます。購入に関する記録の削除は、Gumroad のポリシーに従い、Gumroad へ依頼してください。</li>
+<li><strong>Gemini Notebook のノートブック</strong>: Gemini Notebook の画面で、あなた自身が削除してください。</li>
+</ul>
+
+<h2>8. Google API サービスのユーザーデータに関するポリシー</h2>
+<p>Tube2Notebook's use and transfer of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+<p>（日本語訳）Tube2Notebook による、Google API から受け取った情報の利用と転送は、限定的な使用の要件を含め、<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API サービスのユーザーデータに関するポリシー</a>に従います。</p>
+
+<h2>9. 免責</h2>
+<ul>
+<li>文字起こしは、<strong>私的利用の範囲</strong>で使ってください。動画の著作権は、それぞれの権利者にあります。取得した内容の再配布・公開・販売は、しないでください。使い方に関する責任は、利用者が負います。</li>
+<li>YouTube や Gemini Notebook の仕様変更、自動アクセスの制限などで、本拡張が動かなくなることがあります。取得できない動画があることもあります（字幕が無い、メンバー限定など）。動作の継続や、取得の完全さは保証しません。</li>
+<li>本拡張は非公式のツールで、Google LLC とは関係ありません。</li>
+<li>本拡張の利用によって生じた損害について、開発者は、法令で許される範囲で責任を負いません。</li>
+</ul>
+
+<h2>10. ポリシーの変更</h2>
+<p>このポリシーを変更するときは、このページを更新し、制定日の下に改定日を記します。</p>
+
+<h2>11. 問い合わせ先</h2>
+<p>公開リポジトリの GitHub Issues までお願いします: <a href="https://github.com/mindee-jp/tube2notebook/issues">https://github.com/mindee-jp/tube2notebook/issues</a></p>
+<p class="mut">個人情報（メールアドレスなど）は、Issue に書かないでください。</p>
+<p><a href="support.html">サポートページ</a> / <a href="index.html">トップ</a></p>
+</section>
+
+<hr>
+
+<section id="en" lang="en">
+<h1>Tube2Notebook Privacy Policy</h1>
+<div class="lang"><a href="#ja">日本語</a><a href="#en">English</a></div>
+<p class="mut">Effective date: November 20, 2026 / Revised: December 18, 2026 (changed the seller and license service from Polar to Gumroad)</p>
+<p>Tube2Notebook ("the extension") is a Chrome extension that collects transcripts of YouTube channels and playlists and imports them into Gemini Notebook (formerly NotebookLM). It is an <strong>unofficial tool and is not affiliated with Google LLC</strong>. Gemini, YouTube and Google Drive are trademarks of Google LLC. This policy explains what information the extension handles and why.</p>
+
+<h2>1. Summary</h2>
+<ul>
+<li>The extension does <strong>not send your information to the developer's servers</strong>. The developer does not receive your data.</li>
+<li>Transcripts and similar data are stored only in your Chrome (on your device), in your own Google Drive, and in your Downloads folder.</li>
+<li>To verify the Pro license, the extension sends your license key and the product ID to Gumroad, our seller (Section 6). Payment information (such as card numbers) is handled by Gumroad; neither the extension nor the developer receives it.</li>
+<li>We do not sell your data. There are no ads and no analytics tools.</li>
+</ul>
+
+<h2>2. Information handled and where it is stored</h2>
+<table>
+<tr><th>Information</th><th>Details</th><th>Where stored</th></tr>
+<tr><td>Registered channels and playlists</td><td>Names, URLs, video lists, fetch progress, schedule settings, Gemini Notebook notebook URLs and names</td><td>On your device (Chrome extension storage)</td></tr>
+<tr><td>Transcripts</td><td>Video titles, upload dates and transcripts fetched from YouTube (the description text when there are no captions)</td><td>On your device (extension storage). Depending on your save-location setting, also saved as Markdown files in your own Google Drive or your Downloads folder</td></tr>
+<tr><td>Settings</td><td>Save location, folder names, auto-fetch time, language, etc.</td><td>On your device (extension storage)</td></tr>
+<tr><td>Activity log</td><td>A record of progress and errors (may include video titles). It leaves your device only if you copy it yourself with the "Copy" button</td><td>On your device (extension storage)</td></tr>
+<tr><td>Channel list and settings backup</td><td>The names, URLs, notebook URLs and fetch schedules of the channels you registered, and your settings (transcripts and the license key are not included)</td><td>On your device (extension storage). When Google Drive is connected, it is also saved as a file named "Tube2Notebook_settings.json" in the save folder of your own Drive, so you can restore them on another device or after reinstalling</td></tr>
+<tr><td>Google Drive bookkeeping</td><td>IDs of the folders and files the extension created, etc.</td><td>On your device (extension storage)</td></tr>
+<tr><td>Pro license key and activation data</td><td>When you activate Pro: the license key, time of the last check, and Pro status</td><td>On your device (extension storage). Sent to Gumroad at activation and at checks (Section 6)</td></tr>
+<tr><td>Google account email address</td><td>Read from the Google Drive API only to show you which account is connected. It is not stored and not sent anywhere</td><td>Not stored (shown on screen only)</td></tr>
+</table>
+<p>This information is used only to provide the extension's features.</p>
+
+<h2>3. Google sign-in and permissions (Google Drive)</h2>
+<p>When you use the feature that saves transcripts to Google Drive, the extension asks you to connect your Google account. It requests only one scope:</p>
+<ul>
+<li><code>https://www.googleapis.com/auth/drive.file</code> — lets the extension read and write only the files and folders that it created. It cannot see or touch any other file in your Google Drive.</li>
+</ul>
+<p>The extension creates a folder named "Tube2Notebook" in your Drive (the name can be changed in settings) and creates and updates Markdown transcript files and a backup of your channel list and settings (Tube2Notebook_settings.json) in it. It does not set the files to be shared with other people. The extension has Gemini Notebook import the file's URL, acting in your own browser.</p>
+<p>The access token used for sign-in is managed by Chrome. The extension does not send it to the developer.</p>
+
+<h2>4. Who the extension connects to</h2>
+<p>The extension communicates only with the following. There is no developer server.</p>
+<ul>
+<li><strong>YouTube</strong> (youtube.com) — to read a channel's video list and fetch transcripts, using your Chrome's signed-in state (cookies) to read the same information you would see in the browser.</li>
+<li><strong>Google Drive</strong> (googleapis.com) — to create and update transcript files and to disconnect (revoke the token).</li>
+<li><strong>Gemini Notebook</strong> (notebooklm.google.com, notebook.google.com) — to create notebooks and import sources (Drive files). The extension operates the tab where you are signed in.</li>
+<li><strong>Gumroad</strong> (api.gumroad.com) — to activate and verify your Pro license key. What is sent and when is described in Section 6.</li>
+</ul>
+<p>When you choose "Local" saving, the extension uses Chrome's Downloads feature to save files into a "Tube2Notebook" folder inside your Downloads folder.</p>
+
+<h2>5. Sharing with third parties</h2>
+<p>We do not sell or lend your information, and we do not use it for advertising, behavioral analysis or credit assessment. Transcripts and similar data never reach the developer, so the developer cannot read them. The only information sent to a third party is what is sent to Gumroad to verify the Pro license (Section 6).</p>
+
+<h2>6. Buying Pro and the license (Gumroad)</h2>
+<p>The free version lets you register one channel (or playlist). Pro (one-time purchase, $9.99) removes the limit. Purchases are handled by <strong>Gumroad</strong> (gumroad.com), which acts as the seller (Merchant of Record) and processes payment and applicable taxes.</p>
+<ul>
+<li><strong>Payment information</strong>: You enter card details and other payment information only on Gumroad's checkout page. Gumroad handles it; neither the extension nor the developer receives it. Gumroad's handling of personal information is governed by the <a href="https://gumroad.com/privacy">Gumroad Privacy Policy</a>.</li>
+<li><strong>License key</strong>: After purchase, your key is shown on the page right after the purchase and is also in the receipt email from Gumroad. Enter it in the "Pro license" field in the extension's settings to activate. The key is stored on your device (chrome.storage.local).</li>
+<li><strong>What the extension sends to Gumroad</strong>: only the license key and the product ID. It is sent (1) when you activate and (2) once every 24 hours for a check. The purpose is only to confirm that the key is valid (for example, not refunded); Gumroad's response is used only to decide whether Pro is active.</li>
+<li><strong>Nothing is sent to the developer's servers.</strong> The extension talks directly to Gumroad's public API (<code>https://api.gumroad.com</code>).</li>
+<li><strong>If the key becomes invalid</strong>: if a refund or revocation invalidates the key, the extension returns to the free version at the next check (registered channels are kept, but you cannot add new ones). If a check cannot be completed for 30 days, Pro is paused until it can.</li>
+</ul>
+<p>How Gumroad handles purchasers' email addresses and similar data is governed by Gumroad's policy. The developer may see purchase and license key records in the Gumroad dashboard.</p>
+
+<h2>7. How to delete your data</h2>
+<ul>
+<li><strong>Data on your device</strong>: Remove Tube2Notebook from Chrome's Extensions page to delete all extension storage data. You can also delete a channel in the extension to remove just that channel's records.</li>
+<li><strong>Files in Google Drive</strong>: Delete the "Tube2Notebook" folder (or the folder name you set; it holds the transcripts and the backup file Tube2Notebook_settings.json) in Google Drive yourself. Removing the extension does not delete Drive files automatically.</li>
+<li><strong>Files in your Downloads folder</strong>: Delete the "Tube2Notebook" folder inside your Downloads folder.</li>
+<li><strong>Connection to your Google account</strong>: Use the "Disconnect" button in the extension, or remove Tube2Notebook's access under Google Account → Security → Third-party apps &amp; services.</li>
+<li><strong>Pro license key</strong>: Removing the extension deletes the key on your device. To delete purchase records, contact Gumroad according to its policy.</li>
+<li><strong>Notebooks in Gemini Notebook</strong>: Delete them yourself in Gemini Notebook.</li>
+</ul>
+
+<h2>8. Google API Services User Data Policy</h2>
+<p>Tube2Notebook's use and transfer of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+<h2>9. Disclaimer</h2>
+<ul>
+<li>Use transcripts only for <strong>personal use</strong>. Copyright in the videos belongs to their respective owners. Do not redistribute, publish or sell the retrieved content. You are responsible for how you use it.</li>
+<li>The extension may stop working because of changes to YouTube or Gemini Notebook, or restrictions on automated access. Some videos cannot be fetched (no captions, members-only, etc.). We do not guarantee continued operation or completeness.</li>
+<li>The extension is unofficial and is not affiliated with Google LLC.</li>
+<li>To the extent permitted by law, the developer is not liable for damages arising from use of the extension.</li>
+</ul>
+
+<h2>10. Changes to this policy</h2>
+<p>If this policy changes, this page will be updated and a revision date will be added below the effective date.</p>
+
+<h2>11. Contact</h2>
+<p>Please use GitHub Issues in the public repository: <a href="https://github.com/mindee-jp/tube2notebook/issues">https://github.com/mindee-jp/tube2notebook/issues</a></p>
+<p class="mut">Please do not post personal information (such as email addresses) in an Issue.</p>
+<p><a href="support.html">Support page</a> / <a href="index.html">Home</a></p>
+</section>
+</main>
+</body>
+</html>

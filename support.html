@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tube2Notebook Support / サポート</title>
+<style>
+:root{--bg:#fff;--fg:#1f2328;--mut:#59636e;--line:#d1d9e0;--acc:#0b57d0;--card:#f6f8fa;--warn:#fff8c5;--warnb:#d4a72c}
+@media (prefers-color-scheme:dark){:root{--bg:#0d1117;--fg:#e6edf3;--mut:#9198a1;--line:#30363d;--acc:#79b8ff;--card:#161b22;--warn:#2d2a12;--warnb:#9e8a2a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI","Hiragino Sans","Noto Sans JP",sans-serif}
+main{max-width:760px;margin:0 auto;padding:20px 16px 56px}
+h1{font-size:1.6rem;margin:.4em 0}h2{font-size:1.2rem;margin:1.8em 0 .4em;padding-bottom:.2em;border-bottom:1px solid var(--line)}h3{font-size:1.02rem;margin:1.2em 0 .2em}
+a{color:var(--acc)}p,ul,ol{margin:.5em 0}li{margin:.2em 0}
+.note{background:var(--warn);border:1px solid var(--warnb);border-radius:8px;padding:10px 14px;font-size:.92rem}
+.lang{display:flex;gap:8px;margin:8px 0}.lang a{border:1px solid var(--line);border-radius:999px;padding:2px 14px;text-decoration:none;background:var(--card)}
+.mut{color:var(--mut);font-size:.9rem}
+details{border:1px solid var(--line);border-radius:8px;padding:8px 14px;margin:8px 0;background:var(--card)}summary{cursor:pointer;font-weight:600}
+table{border-collapse:collapse;width:100%;font-size:.93rem;display:block;overflow-x:auto}th,td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}th{background:var(--card)}
+code{background:var(--card);padding:1px 5px;border-radius:4px;font-size:.9em;word-break:break-all}
+hr{border:0;border-top:1px solid var(--line);margin:40px 0}
+.cards{display:grid;gap:12px;margin:20px 0}.cards a{display:block;border:1px solid var(--line);border-radius:10px;padding:14px 16px;background:var(--card);text-decoration:none}
+</style>
+</head>
+<body>
+<main>
+<section id="ja" lang="ja">
+<h1>Tube2Notebook サポート</h1>
+<div class="lang"><a href="#ja">日本語</a><a href="#en">English</a></div>
+<p>Tube2Notebook は、YouTube のチャンネル・プレイリストの文字起こしをまとめて Gemini Notebook（旧 NotebookLM）へ取り込む、Chrome 拡張機能です。<strong>非公式のツールで、Google とは関係ありません。</strong></p>
+
+<h2>インストールと更新</h2>
+<ol>
+<li>Chrome ウェブストアで「Tube2Notebook」を開き、「Chrome に追加」を押します。</li>
+<li>ツールバーのパズルのアイコンから、Tube2Notebook をピン留めすると、開きやすくなります。アイコンを押すと、サイドパネルが開きます。</li>
+<li>更新は、Chrome が自動で行います。手作業は要りません。</li>
+</ol>
+
+<h2>動作の条件</h2>
+<ul>
+<li>パソコンの Google Chrome（最新版を推奨）。</li>
+<li>Gemini Notebook に、Google アカウントでログインしていること。ノートブックと Google ドライブは、同じアカウントで使います。</li>
+<li>自動取得の時刻にも、パソコンがスリープしておらず、Chrome が開いている必要があります。</li>
+</ul>
+
+<h2>使い方の要点</h2>
+<ol>
+<li>YouTube のチャンネルかプレイリストのページで、「Tube2Notebook に追加」を押します（サイドパネルに URL を入れても登録できます）。</li>
+<li>初回だけ、Google ドライブへの接続を許可します（要求する権限は、拡張が作ったファイルだけを扱えるものです）。</li>
+<li>文字起こしを取得して、ノートブックに反映します。新着は、決めた時刻（毎日、または毎週）に自動で取得します。</li>
+<li>止めたいときは、サイドパネルの「停止」を押します。</li>
+</ol>
+<p>保存先は、Google ドライブ、またはパソコン（ダウンロードフォルダの中）から選べます。ノートブックを作らず、ファイルだけ保存することもできます。</p>
+
+<h2>料金と Pro 版</h2>
+<ul>
+<li><strong>無料</strong>: 登録できるチャンネル（またはプレイリスト）は 1 つまで。</li>
+<li><strong>Pro（買い切り $9.99）</strong>: 登録が無制限。一度の支払いで、サブスクリプションではありません。</li>
+</ul>
+<h3>購入のしかた</h3>
+<ol>
+<li>拡張の設定の「Pro ライセンス」欄、または上限に達したときの案内から、購入ページを開きます。</li>
+<li>決済は、Gumroad（gumroad.com）の画面で行います。決済と各国の税は、Gumroad が扱います。</li>
+<li>購入が終わった直後の画面に、ライセンスキーが表示されます。コピーしておいてください。同じキーは、Gumroad から届くレシートのメールにも書かれています。</li>
+</ol>
+<h3>キーの入れ方</h3>
+<ol>
+<li>拡張のサイドパネルで、設定を開きます。</li>
+<li>「Pro ライセンス」欄に、コピーしたキーを貼り付けて、有効化を押します。</li>
+<li>有効になると、登録数の上限がなくなります。</li>
+</ol>
+<p>1 本のキーで、使う端末の台数に<strong>制限はありません</strong>。拡張を入れ直したときや、別の端末で使うときは、同じキーを入れてください。拡張は、24 時間に 1 回、キーが有効かを確認します（インターネットへの接続が要ります）。</p>
+<h3>キーをなくしたとき</h3>
+<p>購入直後の画面と、Gumroad から届いたレシートのメールに、キーが書かれています。見つからないときは、次の手順で、レシートをもう一度メールで受け取れます。</p>
+<ol>
+<li><a href="https://gumroad.com/license-key-lookup">https://gumroad.com/license-key-lookup</a> を開きます。</li>
+<li>購入時のメールアドレスを入れます。</li>
+<li>キーが書かれたレシートが、そのメールアドレスに、もう一度届きます。</li>
+</ol>
+<h3>返金</h3>
+<p>購入から <strong>14 日以内</strong>なら、理由を問わず全額を返金します。14 日を過ぎたあとは、返金できません。</p>
+<p>返金を希望するときは、<a href="mailto:contact@mindee.jp">contact@mindee.jp</a> まで、購入時のメールアドレスと購入日をお知らせください。GitHub Issues には書かないでください（公開されるため）。返金すると、ライセンスキーは無効になり、拡張は次の確認（24 時間以内）で無料版に戻ります。登録済みのチャンネルは消えません。</p>
+
+<h2>よくある質問</h2>
+<details><summary>字幕（文字起こし）が無い動画はどうなりますか？</summary><p>字幕が無い動画は、概要欄のテキストを記録します。メンバー限定など再生できない動画は、取得できません。</p></details><details><summary>ライブ配信やショートは取得されますか？</summary><p>チャンネルでは、通常の動画を取得します。ライブ配信とショートは、通常の動画が無いチャンネルだけ取得します。プレイリストは、すべての動画を取得します（非公開・削除済みの動画は除きます）。</p></details><details><summary>無料版の上限は？</summary><p>登録できるチャンネル（またはプレイリスト）は 1 つまでです。登録済みのものは消えませんが、新しく足すには Pro が要ります。</p></details><details><summary>キーが使えません</summary><p>次を順に確認してください。(1) キーの前後に空白や改行が入っていないか（コピーし直す）。(2) インターネットに接続できているか。(3) 返金や失効で、キーが無効になっていないか。無効だと、次の確認で無料版に戻ります。(4) 30 日間確認できないと、確認できるまで Pro が止まります。ネットに接続して、しばらく待つか、拡張を開き直してください。それでも直らないときは、キーそのものは書かず、症状を問い合わせ先に書いてください。</p></details><details><summary>Google ドライブへの接続は安全ですか？ 何を見られますか？</summary><p>要求する権限は drive.file だけで、この拡張が作ったファイル・フォルダだけを扱えます。ほかのファイルは見えません。ファイルは、あなた自身のドライブの「Tube2Notebook」フォルダ（名前は設定で変更可）に作られ、他人との共有はされません。</p></details><details><summary>別のパソコンや、入れ直したあとに、登録したチャンネルを戻せますか？</summary><p>戻せます。同じ Google アカウント・同じ保存フォルダで Google ドライブに接続すると、パネルに「チャンネルと設定を戻しますか？」という案内が出ます。「復元する」を押すと、チャンネル一覧と設定が戻り、各チャンネルの取得が始まります。保存済みの動画はドライブの文字起こしから読み取り、新しい動画だけを取得します。無料版で戻せるのは 1 チャンネルまでです。すべて戻したいときは、先に設定で Pro キーを入力してください。</p></details><details><summary>Google ドライブとの接続を解除するには？</summary><p>拡張の画面の「接続を解除」を押します。Google アカウントの「セキュリティ」→「サードパーティのアプリとサービス」からも、取り消せます。</p></details><details><summary>ノートブックに反映されません</summary><p>Gemini Notebook に、同じ Google アカウントでログインしているか確認してください。Gemini Notebook の画面が変わった直後は、動かないことがあります。その場合は、拡張の更新をお待ちください。ログを添えて、問い合わせてください。</p></details><details><summary>取得が途中で止まりました</summary><p>パソコンのスリープや通信の切れで止まることがあります。多くの場合、通信が戻ると、続きから自動で再開します。再開しないときは、チャンネルをもう一度実行してください（取得済みの動画はやり直しません）。動画ごとに失敗したものは、次の取得で再試行されます。YouTube 側の制限で連続して失敗するときは、時間をおいてください。</p></details><details><summary>自動取得が動きません</summary><p>自動取得の時刻に、パソコンがスリープしておらず、Chrome が開いている必要があります。パソコンを、スリープしない設定にしてください。</p></details><details><summary>ログのコピーと、問い合わせのしかた</summary><p>サイドパネルのログ欄の「コピー」を押すと、動作ログをクリップボードにコピーできます。ログには、動画のタイトルが含まれることがあります。下の問い合わせ先の GitHub Issues に、症状（何をして、どうなったか）と、必要なら見られても構わない部分のログを貼ってください。メールアドレスなどの個人情報は、書かないでください。</p></details><details><summary>保存したデータを削除するには？</summary><p>Chrome の拡張機能の画面で Tube2Notebook を削除すると、端末内のデータが消えます。Google ドライブの「Tube2Notebook」フォルダと、ダウンロードフォルダ内の「Tube2Notebook」フォルダは、ご自身で削除してください。くわしくは、プライバシーポリシーをご覧ください。</p></details><details><summary>取得した文字起こしは、自由に使えますか？</summary><p>私的利用の範囲で使ってください。動画の著作権は、それぞれの権利者にあります。再配布や公開はしないでください。</p></details>
+<h2>問い合わせ先</h2>
+<p>公開リポジトリの GitHub Issues までお願いします: <a href="https://github.com/mindee-jp/tube2notebook/issues">https://github.com/mindee-jp/tube2notebook/issues</a></p>
+<p class="mut">個人情報（メールアドレスなど）やライセンスキーは、書かないでください。</p>
+<p><a href="privacy.html">プライバシーポリシー</a> / <a href="index.html">トップ</a></p>
+</section>
+
+<hr>
+
+<section id="en" lang="en">
+<h1>Tube2Notebook Support</h1>
+<div class="lang"><a href="#ja">日本語</a><a href="#en">English</a></div>
+<p>Tube2Notebook is a Chrome extension that collects the transcripts of whole YouTube channels and playlists and imports them into Gemini Notebook (formerly NotebookLM). <strong>It is an unofficial tool and is not affiliated with Google.</strong></p>
+
+<h2>Install and update</h2>
+<ol>
+<li>Open "Tube2Notebook" in the Chrome Web Store and click "Add to Chrome".</li>
+<li>Pin it from the puzzle-piece icon in the toolbar to find it easily. Clicking the icon opens the side panel.</li>
+<li>Chrome updates it automatically. Nothing to do by hand.</li>
+</ol>
+
+<h2>Requirements</h2>
+<ul>
+<li>Google Chrome on a computer (latest version recommended).</li>
+<li>You must be signed in to Gemini Notebook with your Google account. Use the same account for notebooks and Google Drive.</li>
+<li>At the scheduled auto-fetch time too, your computer must not be asleep and Chrome must be open.</li>
+</ul>
+
+<h2>How to use</h2>
+<ol>
+<li>On a YouTube channel or playlist page, click "Add to Tube2Notebook" (or paste the URL into the side panel).</li>
+<li>The first time, allow access to Google Drive (the permission only lets the extension handle files it created).</li>
+<li>It fetches transcripts and syncs them to your notebook. New videos are fetched automatically at the time you set (daily or weekly).</li>
+<li>To stop, click "Stop" in the side panel.</li>
+</ol>
+<p>You can save to Google Drive or to your computer (inside the Downloads folder). You can also skip the notebook and just save files.</p>
+
+<h2>Pricing and Pro</h2>
+<ul>
+<li><strong>Free</strong>: one registered channel (or playlist).</li>
+<li><strong>Pro (one-time purchase, $9.99)</strong>: unlimited registrations. One payment, not a subscription.</li>
+</ul>
+<h3>How to buy</h3>
+<ol>
+<li>Open the purchase page from the "Pro license" field in the extension's settings, or from the notice shown when you reach the limit.</li>
+<li>Payment is made on the page of Gumroad (gumroad.com). Gumroad handles payment and applicable taxes.</li>
+<li>When the purchase is complete, your license key is shown on the page right after the purchase. Copy it. The same key is also in the receipt email sent by Gumroad.</li>
+</ol>
+<h3>Entering the key</h3>
+<ol>
+<li>Open the settings in the extension's side panel.</li>
+<li>Paste the key you copied into the "Pro license" field and press activate.</li>
+<li>Once active, the registration limit is lifted.</li>
+</ol>
+<p>One key works on <strong>any number of devices</strong>. After reinstalling the extension, or on another device, just enter the same key again. The extension checks that the key is still valid once every 24 hours (an internet connection is needed).</p>
+<h3>If you lose the key</h3>
+<p>The key is shown on the page right after purchase and in the receipt email from Gumroad. If you cannot find it, you can have the receipt emailed to you again:</p>
+<ol>
+<li>Open <a href="https://gumroad.com/license-key-lookup">https://gumroad.com/license-key-lookup</a>.</li>
+<li>Enter the email address you used to buy.</li>
+<li>The receipt with your license key is sent to that email address again.</li>
+</ol>
+<h3>Refunds</h3>
+<p>Within <strong>14 days</strong> of purchase, we give a full refund for any reason. After 14 days, purchases are not refundable.</p>
+<p>To request a refund, send the email address you used to buy and the purchase date to <a href="mailto:contact@mindee.jp">contact@mindee.jp</a>. Please do not post it in GitHub Issues, which are public. After a refund, the license key is invalidated and the extension returns to the free version at its next check (within 24 hours). Your registered channels are kept.</p>
+
+<h2>FAQ</h2>
+<details><summary>What about videos without captions?</summary><p>For videos without captions, the description text is saved instead. Videos that can't be played (such as members-only videos) can't be fetched.</p></details><details><summary>Are live streams and Shorts fetched?</summary><p>For channels, regular videos are fetched. Live streams and Shorts are fetched only when a channel has no regular videos. For playlists, every video is fetched (private and deleted videos are skipped).</p></details><details><summary>What is the limit of the free version?</summary><p>You can register one channel (or playlist). Already registered ones are kept, but adding more requires Pro.</p></details><details><summary>My key doesn't work</summary><p>Check in order: (1) no spaces or line breaks around the key (copy it again); (2) you are connected to the internet; (3) the key has not been invalidated by a refund or revocation — if so, the extension returns to free at the next check; (4) if a check cannot be completed for 30 days, Pro is paused until it can — connect to the internet and wait a moment, or reopen the extension. If it still fails, describe the symptoms to us without posting the key itself.</p></details><details><summary>Is connecting to Google Drive safe? What can it see?</summary><p>It requests only the drive.file scope, so it can handle only the files and folders it created. It cannot see your other files. Files are created in a "Tube2Notebook" folder (name configurable) in your own Drive and are not shared with anyone.</p></details><details><summary>Can I restore my registered channels on another computer or after reinstalling?</summary><p>Yes. Connect Google Drive with the same Google account and the same save folder, and the panel offers to restore your channel list and settings. Press "Restore" and the channels and settings come back, and each channel starts fetching. Videos already saved are read from the transcripts on Drive, and only new videos are fetched. The free version restores up to 1 channel. To restore them all, enter your Pro key in settings first.</p></details><details><summary>How do I disconnect Google Drive?</summary><p>Click "Disconnect" in the extension. You can also revoke access under Google Account → Security → Third-party apps &amp; services.</p></details><details><summary>Nothing shows up in my notebook</summary><p>Check that you are signed in to Gemini Notebook with the same Google account. Right after Gemini Notebook changes its screens, automation may fail; wait for an extension update. Please contact us with the log.</p></details><details><summary>Fetching stopped midway</summary><p>Sleep or a dropped connection can stop it. In most cases it resumes automatically from where it left off once the connection returns. If it doesn't, run the channel again (videos already fetched are not redone). Videos that failed are retried on the next fetch. If it keeps failing because of YouTube-side limits, wait a while.</p></details><details><summary>Auto-fetch doesn't run</summary><p>At the scheduled time, your computer must be awake and Chrome must be open. Set your computer not to sleep.</p></details><details><summary>How to copy the log and contact us</summary><p>Click "Copy" in the log area of the side panel to copy the activity log to the clipboard. The log may include video titles. Post the symptoms (what you did and what happened) and, if you are comfortable, the relevant part of the log in GitHub Issues below. Please do not post personal information such as email addresses.</p></details><details><summary>How do I delete the saved data?</summary><p>Remove Tube2Notebook on Chrome's Extensions page to delete on-device data. Delete the "Tube2Notebook" folder in Google Drive and the one inside your Downloads folder yourself. See the Privacy Policy for details.</p></details><details><summary>Can I use the transcripts freely?</summary><p>Use them for personal use only. Copyright in the videos belongs to their owners. Please do not redistribute or publish them.</p></details>
+<h2>Contact</h2>
+<p>Please use GitHub Issues in the public repository: <a href="https://github.com/mindee-jp/tube2notebook/issues">https://github.com/mindee-jp/tube2notebook/issues</a></p>
+<p class="mut">Please do not post personal information such as email addresses, or your license key.</p>
+<p><a href="privacy.html">Privacy Policy</a> / <a href="index.html">Home</a></p>
+</section>
+</main>
+</body>
+</html>
