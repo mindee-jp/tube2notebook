@@ -27,12 +27,12 @@ hr{border:0;border-top:1px solid var(--line);margin:40px 0}
 <section id="ja" lang="ja">
 <h1>Tube2Notebook プライバシーポリシー</h1>
 <div class="lang"><a href="#ja">日本語</a><a href="#en">English</a></div>
-<p class="mut">制定日: 2026年11月20日 / 改定日: 2026年12月18日（決済・ライセンスの管理を Polar から Gumroad に変更）</p>
+<p class="mut">制定日: 2026年11月20日 / 改定日: 2026年12月18日（決済・ライセンスの管理を Polar から Gumroad に変更）、2026年12月25日（問い合わせ先をフォームとメールに変更し、その扱いを追加）</p>
 <p>Tube2Notebook（以下「本拡張」）は、YouTube のチャンネルやプレイリストの文字起こしを集め、Gemini Notebook（旧 NotebookLM）に取り込むための Chrome 拡張機能です。本拡張は<strong>非公式のツールで、Google LLC とは関係ありません</strong>。Gemini・YouTube・Google ドライブは Google LLC の商標です。このポリシーは、本拡張が扱う情報と、その使いみちを説明します。</p>
 
 <h2>1. 要点</h2>
 <ul>
-<li>本拡張は、開発者のサーバーに、あなたの情報を<strong>送りません</strong>。開発者はあなたのデータを受け取りません。</li>
+<li>本拡張は、開発者のサーバーに、あなたの情報を<strong>送りません</strong>。開発者はあなたのデータを受け取りません（あなた自身が問い合わせで送った内容を除きます。第 11 章）。</li>
 <li>文字起こしなどのデータは、あなたの Chrome（端末内）、あなた自身の Google ドライブ、あなたのダウンロードフォルダにだけ保存されます。</li>
 <li>Pro 版のライセンスの確認のため、本拡張は販売者の Gumroad に、ライセンスキーと商品 ID を送ります（第 6 章）。決済情報（カード番号など）は Gumroad が扱い、本拡張と開発者は受け取りません。</li>
 <li>データの販売はしません。広告や解析ツールも入っていません。</li>
@@ -61,7 +61,7 @@ hr{border:0;border-top:1px solid var(--line);margin:40px 0}
 <p>ログインのためのアクセストークンは、Chrome が管理します。本拡張は、これを開発者に送りません。</p>
 
 <h2>4. 通信先</h2>
-<p>本拡張が通信するのは、次の相手だけです。開発者のサーバーはありません（開発者自身のサーバーへは、何も送りません）。</p>
+<p>本拡張が通信するのは、次の相手だけです。開発者自身のサーバーへは、何も送りません（問い合わせフォームはウェブページで、あなたが送信したときだけ、内容が開発者に届きます。第 11 章）。</p>
 <ul>
 <li><strong>YouTube</strong>（youtube.com）— チャンネルの動画一覧と、文字起こしの取得。あなたの Chrome のログイン状態（Cookie）を使って、あなたがブラウザで見るのと同じ情報を読みます。</li>
 <li><strong>Google ドライブ</strong>（googleapis.com）— 文字起こしのファイルの作成・更新、接続の解除（トークンの取り消し）。</li>
@@ -110,8 +110,11 @@ hr{border:0;border-top:1px solid var(--line);margin:40px 0}
 <p>このポリシーを変更するときは、このページを更新し、制定日の下に改定日を記します。</p>
 
 <h2>11. 問い合わせ先</h2>
-<p>公開リポジトリの GitHub Issues までお願いします: <a href="https://github.com/mindee-jp/tube2notebook/issues">https://github.com/mindee-jp/tube2notebook/issues</a></p>
-<p class="mut">個人情報（メールアドレスなど）は、Issue に書かないでください。</p>
+<ul>
+<li>フォーム: <a href="contact.html">問い合わせページ</a></li>
+<li>メール: <a href="mailto:contact@mindee.jp">contact@mindee.jp</a></li>
+</ul>
+<p>問い合わせたときは、あなたのメールアドレスと、書かれた内容を、開発者が受け取ります。拡張のボタンから開いたフォームで送ったときは、拡張のバージョンも届きます。フォームの内容は、開発者のサーバー（mindee.jp）を通して、メールで開発者に届きます。これらは、問い合わせへの返信と対応のためだけに使います。</p>
 <p><a href="support.html">サポートページ</a> / <a href="index.html">トップ</a></p>
 </section>
 
@@ -120,12 +123,12 @@ hr{border:0;border-top:1px solid var(--line);margin:40px 0}
 <section id="en" lang="en">
 <h1>Tube2Notebook Privacy Policy</h1>
 <div class="lang"><a href="#ja">日本語</a><a href="#en">English</a></div>
-<p class="mut">Effective date: November 20, 2026 / Revised: December 18, 2026 (changed the seller and license service from Polar to Gumroad)</p>
+<p class="mut">Effective date: November 20, 2026 / Revised: December 18, 2026 (changed the seller and license service from Polar to Gumroad); December 25, 2026 (changed the contact to a form and email, and added how inquiries are handled)</p>
 <p>Tube2Notebook ("the extension") is a Chrome extension that collects transcripts of YouTube channels and playlists and imports them into Gemini Notebook (formerly NotebookLM). It is an <strong>unofficial tool and is not affiliated with Google LLC</strong>. Gemini, YouTube and Google Drive are trademarks of Google LLC. This policy explains what information the extension handles and why.</p>
 
 <h2>1. Summary</h2>
 <ul>
-<li>The extension does <strong>not send your information to the developer's servers</strong>. The developer does not receive your data.</li>
+<li>The extension does <strong>not send your information to the developer's servers</strong>. The developer does not receive your data, except what you choose to send when you contact us (Section 11).</li>
 <li>Transcripts and similar data are stored only in your Chrome (on your device), in your own Google Drive, and in your Downloads folder.</li>
 <li>To verify the Pro license, the extension sends your license key and the product ID to Gumroad, our seller (Section 6). Payment information (such as card numbers) is handled by Gumroad; neither the extension nor the developer receives it.</li>
 <li>We do not sell your data. There are no ads and no analytics tools.</li>
@@ -154,7 +157,7 @@ hr{border:0;border-top:1px solid var(--line);margin:40px 0}
 <p>The access token used for sign-in is managed by Chrome. The extension does not send it to the developer.</p>
 
 <h2>4. Who the extension connects to</h2>
-<p>The extension communicates only with the following. There is no developer server.</p>
+<p>The extension communicates only with the following. Nothing is sent to the developer's own servers (the contact form is a web page, and its contents reach the developer only when you submit it; see Section 11).</p>
 <ul>
 <li><strong>YouTube</strong> (youtube.com) — to read a channel's video list and fetch transcripts, using your Chrome's signed-in state (cookies) to read the same information you would see in the browser.</li>
 <li><strong>Google Drive</strong> (googleapis.com) — to create and update transcript files and to disconnect (revoke the token).</li>
@@ -202,8 +205,11 @@ hr{border:0;border-top:1px solid var(--line);margin:40px 0}
 <p>If this policy changes, this page will be updated and a revision date will be added below the effective date.</p>
 
 <h2>11. Contact</h2>
-<p>Please use GitHub Issues in the public repository: <a href="https://github.com/mindee-jp/tube2notebook/issues">https://github.com/mindee-jp/tube2notebook/issues</a></p>
-<p class="mut">Please do not post personal information (such as email addresses) in an Issue.</p>
+<ul>
+<li>Form: <a href="contact.html#en">contact page</a></li>
+<li>Email: <a href="mailto:contact@mindee.jp">contact@mindee.jp</a></li>
+</ul>
+<p>When you contact us, the developer receives your email address and what you write. If you use the form opened from the extension, the extension version is included. The form is delivered to the developer by email through the developer's server (mindee.jp). This information is used only to reply to and handle your inquiry.</p>
 <p><a href="support.html">Support page</a> / <a href="index.html">Home</a></p>
 </section>
 </main>
